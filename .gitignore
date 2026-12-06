@@ -1,0 +1,13 @@
+# 虛擬環境
+.venv/
+venv/
+
+# 金鑰（絕對不能上傳）
+.streamlit/secrets.toml
+
+# 其他
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
